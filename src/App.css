@@ -1,42 +1,50 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
+.Card{
+    width:200px;
+    height: 250px;
+    background-color: rgb(122, 102, 93);
+    display: flex;
+    
+    flex-direction: column;
+    margin: 4px;
+    border-radius: 10px;
+    transition: transform 0.2s  ease-in-out ;
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
+.Card:hover{
+    transform: scale(1.04);
+    box-shadow: 0px 0px 10px 0.4px rgb(244, 243, 241);
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+}
+.pic{
+    background-color:rgb(117, 58, 30);
+    border-radius: 10px;
+}
+.pok{
+    text-align: center;
+    margin-top: 7px;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    color: rgb(246, 250, 253);
+}
+.displaygrid{
+    display: grid;
+
+     grid-template-columns: repeat(6, minmax(200px, 1fr));
+    gap:20px;
+
+    width:100%;
+}
+@media (max-width: 720px) {
+  .displaygrid{
+    display: grid;
+    grid-template-columns: repeat(3,minmax(200px, 1fr));
   }
-  to {
-    transform: rotate(360deg);
+}
+@media (max-width: 500px) {
+  .displaygrid{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(200px, 1fr));
   }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }
